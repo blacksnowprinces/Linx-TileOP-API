@@ -1,6 +1,7 @@
 #ifndef TSTORE_BACKEND_HPP
 #define TSTORE_BACKEND_HPP
 
+#include "jcore/abi_version.h"
 #include "common/pto_tile.hpp"
 
 using namespace pto;

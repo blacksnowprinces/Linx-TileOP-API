@@ -3,6 +3,8 @@
 
 #include <stdint.h>
 
+#include "jcore/abi_version.h"
+
 // On the LLVM Linx target (__linx), the scalar storage types (__tf32 etc.)
 // are provided by the compiler's linx_blkc.h builtin header, so this compat
 // fallback must not redefine them.

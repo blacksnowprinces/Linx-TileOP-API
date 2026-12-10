@@ -1,6 +1,7 @@
 #ifndef TEMPLATE_ASM_HPP
 #define TEMPLATE_ASM_HPP
 
+#include "jcore/abi_version.h"
 #include <cassert>
 #include "common/pto_packed_bf16.hpp"
 

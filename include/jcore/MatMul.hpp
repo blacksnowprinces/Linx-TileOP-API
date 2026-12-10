@@ -1,6 +1,7 @@
 #ifndef MATMUL_HPP
 #define MATMUL_HPP
 
+#include "jcore/abi_version.h"
 #include "common/pto_tile.hpp"
 #include "jcore/template_asm.hpp"
 

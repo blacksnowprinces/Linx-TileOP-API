@@ -1,6 +1,7 @@
 #ifndef _INCLUDE_JCORE_TYPE_H_
 #define _INCLUDE_JCORE_TYPE_H_
 
+#include "jcore/abi_version.h"
 #include <type_traits>
 #include <cstddef>
 

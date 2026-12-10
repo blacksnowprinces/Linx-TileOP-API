@@ -23,7 +23,7 @@ SUITES = (
     'test_shared_nd_to_cube', 'test_element_regions_removed',
     'test_tile_array_participant_mask',
     'test_static_matmul_shapes',
-    'test_indexed_mask', 'test_mx_operand_order',
+    'test_indexed_mask', 'test_mx_operand_order', 'test_abi_compatibility',
 )
 
 

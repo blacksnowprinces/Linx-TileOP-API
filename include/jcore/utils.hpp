@@ -1,6 +1,7 @@
 #ifndef JCORES_UTILS_HPP
 #define JCORES_UTILS_HPP
 
+#include "jcore/abi_version.h"
 #include <iomanip>
 #include "common/pto_tileop.hpp"
 #include "common/tileop_api.hpp"

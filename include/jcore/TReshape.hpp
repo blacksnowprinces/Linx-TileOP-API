@@ -1,6 +1,7 @@
 #ifndef PTO_JCORE_T_RESHAPE_HPP_
 #define PTO_JCORE_T_RESHAPE_HPP_
 
+#include "jcore/abi_version.h"
 #include "common/pto_tile.hpp"
 
 using namespace pto;

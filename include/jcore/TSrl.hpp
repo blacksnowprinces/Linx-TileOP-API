@@ -1,6 +1,7 @@
 #ifndef TSRL_HPP
 #define TSRL_HPP
 
+#include "jcore/abi_version.h"
 #include "common/pto_tile.hpp"
 #include "jcore/constants.hpp"
 #include <type_traits>

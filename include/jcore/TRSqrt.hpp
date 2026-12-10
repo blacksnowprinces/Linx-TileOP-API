@@ -1,6 +1,7 @@
 #ifndef TRSQRT_HPP
 #define TRSQRT_HPP
 
+#include "jcore/abi_version.h"
 #include "common/pto_tile.hpp"
 
 using namespace pto;

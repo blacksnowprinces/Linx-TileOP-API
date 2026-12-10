@@ -47,6 +47,7 @@ check: check-sync-proposal
 	python3 test/test_packed_bf16_numeric.py
 	python3 test/test_issue325_legacy_simt.py
 	python3 test/test_version_header.py
+	python3 test/test_abi_compatibility.py
 	python3 test/test_layout_header_link.py
 	python3 test/test_element_tile_api.py
 	python3 test/test_tile_array_participant_mask.py

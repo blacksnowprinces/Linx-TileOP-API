@@ -1,6 +1,7 @@
 #ifndef TASSEMBLE_HPP
 #define TASSEMBLE_HPP
 
+#include "jcore/abi_version.h"
 #include "common/pto_tile.hpp"
 #include "jcore/constants.hpp"
 using namespace pto;

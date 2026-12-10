@@ -2,6 +2,7 @@
 #define PTO_JCORE_SCALAR_CVT_HPP
 
 #include <cstdint>
+#include "jcore/abi_version.h"
 #include "common/pto_rounding.hpp"
 
 namespace pto::detail {

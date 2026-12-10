@@ -1,6 +1,7 @@
 #ifndef TCOPY_HPP
 #define TCOPY_HPP
 
+#include "jcore/abi_version.h"
 #include "common/pto_tile.hpp"
 #include "jcore/constants.hpp"
 using namespace pto;

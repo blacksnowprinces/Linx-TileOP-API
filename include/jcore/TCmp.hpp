@@ -1,6 +1,7 @@
 #ifndef TCMP_HPP
 #define TCMP_HPP
 
+#include "jcore/abi_version.h"
 #include "common/pto_tile.hpp"
 #include "jcore/constants.hpp"
 #include <assert.h>
