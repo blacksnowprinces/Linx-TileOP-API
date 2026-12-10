@@ -36,6 +36,14 @@ view, not a replacement for the PTO ASL/NDF semantics.
 - [Fixed-point matrix wrappers](docs/tileop-usage/options.md)
 - [Janus scalar conversion](docs/tileop-usage/scalar-conversion.md)
 
+## ABI compatibility
+
+`TILEOP_REQUIRED_ABI_VERSION` is checked against the compiler's `__linx_tileop_abi_min__` /
+`__linx_tileop_abi_max__` macros at compile time, failing on a missing range or mismatch.
+Bump the version only when changing a cross-repo compilation contract (builtin
+signatures/semantics, inline-asm constraints, or calling conventions); widen `max` when
+adding compiler support and raise `min` when dropping an older version.
+
 ## Validation
 
 ```sh

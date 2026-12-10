@@ -2,6 +2,7 @@
 #define PTO_TILEOP_HPP
 
 #include "common/pto_tileop_api_revision.hpp"
+#include "common/pto_tileop_abi.hpp"
 #include "common/pto_pe_runtime.hpp"
 #include "common/pto_tile.hpp"
 #include "common/pto_shared_nd.hpp"
